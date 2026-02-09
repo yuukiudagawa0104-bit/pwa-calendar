@@ -1,0 +1,15 @@
+{
+  "name": "Simple PWA Calendar",
+  "short_name": "Calendar",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "225x225",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>PWA Calendar</title>
+
+  <!-- PWA用 -->
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <h1>現在の日時</h1>
+  <p id="time"></p>
+
+  <script>
+    function updateTime() {
+      const now = new Date();
+      document.getElementById("time").textContent =
+        now.toLocaleString();
+    }
+
+    updateTime();
+    setInterval(updateTime, 1000);
+
+    // Service Worker 登録
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("service-worker.js");
+    }
+  </script>
+</body>
+</html>
